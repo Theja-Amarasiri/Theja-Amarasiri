@@ -13,7 +13,7 @@ I am a Computer Science student specializing in **Artificial Intelligence and Ma
 ### 🤖 [Multi-Document RAG Chatbot](https://github.com/Theja-Amarasiri/streamlit-rag-chatbot)
 An end-to-end Retrieval-Augmented Generation pipeline using **LangChain**, **FAISS**, and **Groq LLMs** for multi-document question-answering with a **Streamlit** front-end.
 
-### 📝 [Handwritten Arithmetic Recognition].
+### 📝 Handwritten Arithmetic Recognition.
 A deep convolutional neural network built with **TensorFlow/Keras** and **OpenCV** to segment and classify handwritten mathematical expressions.
 
 ## 📜 Certifications
